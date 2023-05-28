@@ -1,4 +1,4 @@
 
 ***
-### Create by amania
+### Write by amania
 This wiki has nothing to do with the official
