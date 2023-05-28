@@ -14,8 +14,10 @@ However, I recommend Filza.
 
 ### Step 1 Navigate to the location of the file
 Let's select a file from the CreateTab The file we will be editing is
-/System/Library/PrivateFrameworks/ControlCenterUI.framework/
+/System/Library/PrivateFrameworks/ControlCenterUI.framework/  
+
 <img width="414" alt="image" src="https://github.com/amania-Jailbreak/Misaka-create-Tweak-wiki/assets/91243704/f6f0a5e4-6bb0-433a-ae7b-7b15b9fda6db">  
+
 Press and hold the image file to add it to Queue
 
 ### Step2 create Tweak
